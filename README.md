@@ -14,3 +14,9 @@ docker compose ps
 - Consul UI : http://localhost:8500/
 - phpMyAdmin : http://localhost:8081/
 - Gateway : http://localhost:8888/
+
+## Capture d'écran d'exécution
+
+Commande exécutée : `.\mvnw.cmd test (clientService, voitureService, gatewayService)`
+
+![Capture d'exécution - tp25-micro](screenshots/execution.png)
